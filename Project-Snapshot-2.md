@@ -1,7 +1,8 @@
 # Project Snapshot 2
 
 ## Completed Work
-* None
+* Add a readme file
+* Create a gantt chart
 
 ## Working on...
 * Starting the project
