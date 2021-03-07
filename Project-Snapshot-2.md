@@ -1,5 +1,3 @@
-# Project Snapshot 2
-
 ## Completed Work
 * Add a readme file
 * Create a gantt chart
