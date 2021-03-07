@@ -6,6 +6,7 @@
 * Uploaded System Design Document
 
 ## Working on...
+* Creating a Requirements Analysis Document?
 * Starting the project
 * Getting character assets
 * Player movement
@@ -17,6 +18,7 @@ Click [_here_](https://github.com/comp195/spring-2021-final-project-dungeon-dive
 
 ## Notes 
 * I'm very behind schedule so I need to use spring break to catch up!
-* I have no money so I plan to find free assets
+* Attend Weekly meetings!
+* I have no money so I plan to find free assets :(
 * First time doing random map generation
 * Not adept in using Unity
