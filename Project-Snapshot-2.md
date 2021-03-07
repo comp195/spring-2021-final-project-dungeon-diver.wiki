@@ -1,7 +1,9 @@
 # Dungeon Diver
-## Completed Work
-* Add a readme file
-* Create a gantt chart
+## Completed...
+* Added a readme file
+* Created a Home wiki page
+* Uploaded Gantt Chart
+* Uploaded System Design Document
 
 ## Working on...
 * Starting the project
@@ -12,3 +14,9 @@
 
 ## Gantt Chart
 Click [_here_](https://github.com/comp195/spring-2021-final-project-dungeon-diver/blob/d0a813b5aae480c7bc2da3fc28997ad08afaa12c/DungeonDiver_GanttChart.pdf) to navigate to the chart.
+
+## Notes 
+* I'm very behind schedule so I need to use spring break to catch up!
+* I have no money so I plan to find free assets
+* First time doing random map generation
+* Not adept in using Unity
