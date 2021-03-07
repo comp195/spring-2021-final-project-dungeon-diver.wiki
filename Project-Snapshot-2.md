@@ -4,9 +4,9 @@
 * Created a Home wiki page
 * Uploaded Gantt Chart
 * Uploaded System Design Document
+* Uploaded Requirements Analysis Document
 
 ## Working on...
-* Creating a Requirements Analysis Document?
 * Starting the project
 * Getting character assets
 * Player movement
