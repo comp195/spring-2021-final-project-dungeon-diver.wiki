@@ -5,6 +5,7 @@
 * Uploaded Gantt Chart
 * Uploaded System Design Document
 * Uploaded Requirements Analysis Document
+* Created a Kanban [_here_](https://github.com/comp195/spring-2021-final-project-dungeon-diver/projects/1)
 
 ## Working on...
 * Starting the project
