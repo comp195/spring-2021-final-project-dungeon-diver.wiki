@@ -25,3 +25,5 @@ My readme file also has links to other documents.
 * I have no money so I plan to find free assets :(
 * First time doing random map generation
 * Not adept in using Unity
+* Kind of unrelated, but its hard to balance 6 days of work and full time school
+* I need to find a way to balance it better!
