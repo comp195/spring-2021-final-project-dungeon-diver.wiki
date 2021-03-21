@@ -1,9 +1,9 @@
 # Dungeon Diver
 ## Completed...
-* 
+* added Unity Project
+* got Player/Enemy assets
 
 ## Working on...
-* Getting character assets
 * Player movement
 * Map design
 * Map coding
