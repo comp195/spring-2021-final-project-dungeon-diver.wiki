@@ -21,3 +21,4 @@ My readme file also has links to other documents.
 * Lots of time wasted trying to find good assets
 * Lots of time spent trying to learn how to create my own sprites
 * Had some trouble trying to implement version control, got it working in the end
+* I plan to make great progress in the upcoming days
