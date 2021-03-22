@@ -7,8 +7,8 @@
 
 ## Working on...
 * Player attack animation
-* Map design
-* Map coding
+* Map design (Behind Schedule)
+* Map coding (Behind Schedule)
 
 ## Gantt Chart
 Click [_here_](https://github.com/comp195/spring-2021-final-project-dungeon-diver/blob/d0a813b5aae480c7bc2da3fc28997ad08afaa12c/DungeonDiver_GanttChart.pdf) to navigate to the chart.  
