@@ -2,9 +2,11 @@
 ## Completed...
 * added Unity Project
 * got Player/Enemy assets
+* Player movement
+* Player aiming
 
 ## Working on...
-* Player movement
+* Player attack animation
 * Map design
 * Map coding
 
@@ -14,4 +16,5 @@ Click [_here_](https://github.com/comp195/spring-2021-final-project-dungeon-dive
 My readme file also has links to other documents.
 
 ## Notes/Concerns 
-* 
+* Updated my Kanban
+* Updated Gantt Chart
