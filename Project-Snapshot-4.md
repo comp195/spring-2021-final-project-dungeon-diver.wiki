@@ -19,5 +19,7 @@ My readme file also has links to other documents.
 ## Notes/Concerns 
 * Updated my Kanban
 * Updated Gantt Chart
+* 15 possible room combinations have been created. The code is supposed to randomly generate a room based on the door combinations.
+* After map generation, the player is able to walk around the rooms and collide with the walls.
 * I have successfully been able to randomly generate rooms. However, I have this bug where it infinitely spawns rooms on top of each other.
 * After fixing this bug, I will be able to smoothly complete the rest of the game's fundamentals.
