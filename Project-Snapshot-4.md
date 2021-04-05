@@ -1,6 +1,6 @@
 # Dungeon Diver
 ## Completed...
-* Map Design
+* Map Design; 15 rooms with all possible door direction combinations. (i.e. room with left and right doors, room with only top door)
 * Camera Movement to follow the Player
 * Camera also "looks" toward the cursor
 * Custom Cursor
