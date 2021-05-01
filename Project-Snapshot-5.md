@@ -13,8 +13,10 @@
 * Cleaning up the animations
 * Adding UI (such as health, damage affects, etc.)
 
-## Gantt Chart
-Click [_here_](https://github.com/comp195/spring-2021-final-project-dungeon-diver/blob/49476cff766e55a59ebb87ea4975e1bfdce24ae8/DungeonDiver_GanttChart.pdf) to navigate to the chart.  
+## Updated Documents
+* Click [_here_](https://github.com/comp195/spring-2021-final-project-dungeon-diver/blob/49476cff766e55a59ebb87ea4975e1bfdce24ae8/DungeonDiver_GanttChart.pdf) to navigate to the chart.  
+* System Design Document
+
 
 My readme file also has links to other documents.
 
