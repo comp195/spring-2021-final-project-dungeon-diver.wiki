@@ -13,7 +13,7 @@
 * Cleaning up the animations
 
 ## Gantt Chart
-Click [_here_](https://github.com/comp195/spring-2021-final-project-dungeon-diver/blob/fccf17ea349e1f72eac1121fc33295b966c84062/DungeonDiver_GanttChart.pdf) to navigate to the chart.  
+Click [_here_](https://github.com/comp195/spring-2021-final-project-dungeon-diver/blob/49476cff766e55a59ebb87ea4975e1bfdce24ae8/DungeonDiver_GanttChart.pdf) to navigate to the chart.  
 
 My readme file also has links to other documents.
 
